@@ -9,7 +9,7 @@
   },
   "pnpm": {
     "overrides": {
-      "immutable@>=5.0.0 <5.1.5": ">=5.1.5",
+      "immutable@>=5.0.0 <5.1.8": ">=5.1.8",
       "picomatch@<2.3.2": ">=2.3.2",
       "serialize-javascript@<7.0.5": ">=7.0.5",
       "serialize-javascript@<=7.0.2": ">=7.0.3",
